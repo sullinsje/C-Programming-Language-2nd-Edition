@@ -1,0 +1,4 @@
+int *pA; /* pA is a pointer to an integer */
+pA = &a[0]; /* pA points to the address of item 0 in a[] */
+x = *pA; /* x is set to the value that pointer pA points to (a[0]) */
+y = *(pA+1); /* y is set to the value at a[1] */
